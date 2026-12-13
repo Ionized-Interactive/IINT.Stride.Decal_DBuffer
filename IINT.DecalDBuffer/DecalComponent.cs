@@ -11,10 +11,7 @@ public class DecalComponent : EntityComponent
 {
     public required Decal Decal;
 
-    public Vector3 Forward;
-
     public DecalComponent()
     {
-        Forward = Vector3.UnitY;
     }
 }

@@ -9,7 +9,7 @@
     <Description>A Stride plugin.</Description>
   </PropertyGroup>
   <ItemGroup>
-    <None Include="DecalComponentGizmo.cs" />
+    <None Include="DecalComponent.cs" />
     <None Include="DecalData.cs" />
   </ItemGroup>
   <ItemGroup>
@@ -26,15 +26,17 @@
     <StrideUpgradeRecord Include="Stride" Version="4.5.11-dev2" />
   </ItemGroup>
   <ItemGroup>
-    <Folder Include="Effects\" />
-  </ItemGroup>
-  <ItemGroup>
     <AdditionalFiles Update="Effects\DecalProjection.sdsl">
       <Generator>StrideShaderKeyGenerator</Generator>
     </AdditionalFiles>
   </ItemGroup>
   <ItemGroup>
     <AdditionalFiles Update="Effects\DBufferCompose.sdsl">
+      <Generator>StrideShaderKeyGenerator</Generator>
+    </AdditionalFiles>
+  </ItemGroup>
+  <ItemGroup>
+    <AdditionalFiles Update="Effects\DecalAlbedo.sdsl">
       <Generator>StrideShaderKeyGenerator</Generator>
     </AdditionalFiles>
   </ItemGroup>

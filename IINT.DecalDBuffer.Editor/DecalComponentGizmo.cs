@@ -9,13 +9,9 @@ using Stride.Rendering;
 using Stride.Rendering.Materials;
 using Stride.Rendering.Materials.ComputeColors;
 using System.Diagnostics.CodeAnalysis;
-using static Stride.Core.BuildEngine.Builder;
 
 namespace IINT.DecalDBuffer.Editor;
 
-/// <summary>
-/// A billboard drawn at the entity in the scene editor, so the component shows where it is.
-/// </summary>
 [GizmoComponent(typeof(DecalComponent), true)]
 public class DecalComponentGizmo : IEntityGizmo
 {
@@ -124,16 +120,16 @@ public class DecalComponentGizmo : IEntityGizmo
                     }
                 }
             },
-            RenderGroup = IEntityGizmo.PickingRenderGroup, // This RenderGroup allows scene picking/selection, use a different one if you don't want selection
+            RenderGroup = IEntityGizmo.PickingRenderGroup,
             Enabled = _isSelected || _isEnabled
         };
 
         var entity = new Entity($"{nameof(Decal)} for {_decal.Entity.Name}") { _bbox };
-        entity.Transform.UseTRS = false; // We're controlling the matrix directly in this case
+        entity.Transform.UseTRS = false;
         entity.Scene = editorScene;
 
         vertexBuffer.DisposeBy(entity);
-        indexBuffer.DisposeBy(entity); // Attach buffers to the entity for manual disposal later
+        indexBuffer.DisposeBy(entity);
     }
 
     public void Update()
