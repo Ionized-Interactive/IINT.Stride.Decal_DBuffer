@@ -11,6 +11,8 @@ Hierarchy:
         - ref!! 0adbf5b5-e302-4b5f-bafb-e5c4497ca0d6
         - ref!! 9a87b1fb-e5ca-4d79-b640-eb30544fb2f5
         - ref!! ba444eac-0773-42ca-8985-20bc9ac5ee28
+        - ref!! 7e0cc29a-d607-48fc-bae5-b416e15fdd94
+        - ref!! 5ef52bff-bc37-4e48-a4c7-a569a04f8b0f
     Parts:
         -   Entity:
                 Id: 0adbf5b5-e302-4b5f-bafb-e5c4497ca0d6
@@ -26,6 +28,34 @@ Hierarchy:
                         Id: be691634-e8e1-44b0-9930-00f40cb15905
                         Model: 48f90971-2554-4063-856d-8a73ec82195e:Sphere
                         Materials: {}
+        -   Entity:
+                Id: 5ef52bff-bc37-4e48-a4c7-a569a04f8b0f
+                Name: Sphere
+                Components:
+                    66110de166f33b3fe9e9c9318450d62d: !TransformComponent
+                        Id: 42ccf1ee-37eb-4fea-bbb7-eb38c44d8d5a
+                        Position: {X: 1.4084609, Y: 0.8288628, Z: 0.15387625}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    126fd3b01a442ee0c335a17ff3eae186: !ModelComponent
+                        Id: 325afb1c-351c-4b26-86a4-7dd685115735
+                        Model: 48f90971-2554-4063-856d-8a73ec82195e:Sphere
+                        Materials:
+                            87f88798410bf4a31c69beb81178b034~0: d9c6d1cb-a160-46c9-b776-ef425f3987aa:UVChecker
+        -   Entity:
+                Id: 7e0cc29a-d607-48fc-bae5-b416e15fdd94
+                Name: Decal1
+                Components:
+                    231b1e6429a2db3844f6d9d01d0b5156: !TransformComponent
+                        Id: 8bf948be-390e-4d1a-943c-29b06456f9ee
+                        Position: {X: -0.6300328, Y: -0.006497592, Z: 0.34152138}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 0.1, Z: 1.0}
+                        Children: {}
+                    c2e84a43e1994ec853a4fe5fe43ad448: !DecalComponent
+                        Id: f5b0e8ca-a329-4d91-878c-0f457942bf11
+                        Decal: 79c1b642-38a5-4d89-b73b-b15fb8bb30f1:UV Decal
         -   Entity:
                 Id: 9a87b1fb-e5ca-4d79-b640-eb30544fb2f5
                 Name: Sphere

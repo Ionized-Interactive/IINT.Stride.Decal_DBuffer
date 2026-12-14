@@ -1,0 +1,12 @@
+shader DecalDiffuse: IMaterialSurfacePixel, DecalProjection
+{
+    compose ComputeColor DiffuseMap;
+
+    // Pixel Shader
+    override void Compute()
+    {
+        var colorBase = diffuseMap.Compute();
+        streams.matDiffuse = colorBase;
+        streams.matColorBase = colorBase;
+    }
+};

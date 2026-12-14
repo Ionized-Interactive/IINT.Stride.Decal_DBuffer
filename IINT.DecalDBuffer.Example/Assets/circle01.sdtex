@@ -1,0 +1,7 @@
+!Texture
+Id: 133b1378-4c57-456f-bb57-63652e4a2bc7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../Resources/circle01.png
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
